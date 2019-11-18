@@ -9,11 +9,5 @@ Eventos is a complete web based event management and publishing application base
 **tech specs:**
 asp.net c# core with mongo db - bootstrap with minimal design based on microservices multitenant 
 
-**stories: **
-1 - a client should be able to create an account 
-2 - a client should be able to create an event with a custom url, picture, description, location and map (website) 
-3 - attendees could register 
-4 - attendance can be taken on event day while checking in ( check in attendees feature) 
-5 - emails to be sent at certain points in the system 
-6 - match making of two or more attendees (attendee directory) 
-7 - GDPR
+currently we are starting development.  Aiming to finish the first prototype in 3 months. 
+you are welcome to contribute
